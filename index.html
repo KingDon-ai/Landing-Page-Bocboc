@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bocboc, Don Gefer Q. | Computer Scientist Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+
+  <header class="navbar">
+  
+    <a href="#home" class="logo">My <span>Portfolio</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="cv.pdf" download class="btn small">Download CV</a>
+  </header>
+
+
+  <section class="hero" id="home">
+
+    <img src="images/slide1.jpe" id="slide" alt="" onerror="this.style.display='none'">
+
+
+    <div class="overlay"></div>
+
+    <div class="hero-text">
+      <p class="small-title">Hello, I’m</p>
+
+
+      <h1>Bocboc <span>Don Gefer Q.</span></h1>
+
+      
+      <h2>Computer Scientist &bull; Developer &bull; Innovator</h2>
+      <p class="tagline">Building intelligent solutions through code, creativity, and technology.</p>
+
+      <a href="#projects" class="btn">&lt;/&gt; Explore My Projects</a>
+    </div>
+
+    <div class="profile">
+      <span>LC</span>
+      <img src="images/profile.jpe" alt="Bocboc Don Gefer" onerror="this.style.display='none'">
+    </div>
+
+    <button id="prev" class="arrow left" aria-label="Previous picture">&#10094;</button>
+    <button id="next" class="arrow right" aria-label="Next picture">&#10095;</button>
+  </section>
+
+
+  <ul class="focus">
+    <li>AI &amp; Machine Learning</li>
+    <li>Web Development</li>
+    <li>Data Structures &amp; Algorithms</li>
+    <li>Computer Graphics</li>
+    <li>Software Engineering</li>
+  </ul>
+
+
+  <section class="skills-section" id="skills">
+    <h2 class="heading">My Skills</h2>
+    <p class="skills-intro">Hover over (or tap) a skill to see my learning progress.</p>
+
+    <!-- CHANGE: copy one skill card to add more. Edit data-percent and data-level to change the progress. -->
+    <div class="skills-container">
+
+      <!-- PYTHON -->
+      <div class="skill-card" data-percent="65" data-level="Intermediate" tabindex="0">
+        <div class="skill-card-top">
+          <span class="skill-number">01</span>
+          <span class="skill-category">PROGRAMMING</span>
+        </div>
+
+        <img src="images/py.png" alt="Python logo" class="skill-image">
+
+        <h3>Python</h3>
+        <p class="skill-description">Practicing programming logic and problem-solving.</p>
+
+        <div class="skill-details">
+          <div class="skill-detail-heading">
+            <span>LEARNING PROGRESS</span>
+            <strong class="skill-percent"></strong>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+
+          <span class="skill-level"></span>
+        </div>
+      </div>
+
+      <!-- HTML5 -->
+      <div class="skill-card" data-percent="75" data-level="Intermediate" tabindex="0">
+        <div class="skill-card-top">
+          <span class="skill-number">02</span>
+          <span class="skill-category">WEB DEVELOPMENT</span>
+        </div>
+
+        <img src="images/html.png" alt="HTML5 logo" class="skill-image">
+
+        <h3>HTML5</h3>
+        <p class="skill-description">Building the structure of web pages.</p>
+
+        <div class="skill-details">
+          <div class="skill-detail-heading">
+            <span>LEARNING PROGRESS</span>
+            <strong class="skill-percent"></strong>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+
+          <span class="skill-level"></span>
+        </div>
+      </div>
+
+      <!-- JAVASCRIPT -->
+      <div class="skill-card" data-percent="45" data-level="Beginner" tabindex="0">
+        <div class="skill-card-top">
+          <span class="skill-number">03</span>
+          <span class="skill-category">PROGRAMMING</span>
+        </div>
+
+        <img src="images/js.png" alt="JavaScript logo" class="skill-image">
+
+        <h3>JavaScript</h3>
+        <p class="skill-description">Making web pages interactive.</p>
+
+        <div class="skill-details">
+          <div class="skill-detail-heading">
+            <span>LEARNING PROGRESS</span>
+            <strong class="skill-percent"></strong>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+
+          <span class="skill-level"></span>
+        </div>
+      </div>
+
+      <!-- CSS -->
+      <div class="skill-card" data-percent="70" data-level="Intermediate" tabindex="0">
+        <div class="skill-card-top">
+          <span class="skill-number">04</span>
+          <span class="skill-category">WEB DEVELOPMENT</span>
+        </div>
+
+        <img src="images/css.png" alt="CSS logo" class="skill-image">
+
+        <h3>CSS</h3>
+        <p class="skill-description">Styling layouts, colors, and responsive designs.</p>
+
+        <div class="skill-details">
+          <div class="skill-detail-heading">
+            <span>LEARNING PROGRESS</span>
+            <strong class="skill-percent"></strong>
+          </div>
+
+          <div class="skill-bar">
+            <div class="skill-progress"></div>
+          </div>
+
+          <span class="skill-level"></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="projects" id="projects">
+    <h2 class="heading">Featured Projects</h2>
+
+    <!-- CHANGE: copy one project card to add more -->
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/slide3.jpe" alt="AI Image Classifier" onerror="this.style.display='none'">
+        </div>
+        <h3>AI Image Classifier</h3>
+        <p>Deep learning model for image recognition.</p>
+        <a href="#" class="btn outline small">View Project</a>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/slide1.jpe" alt="Student Portal" onerror="this.style.display='none'">
+        </div>
+        <h3>Student Portal</h3>
+        <p>A web-based academic management system.</p>
+        <a href="#" class="btn outline small">View Project</a>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/slide4.jpe" alt="3D Graphics Engine" onerror="this.style.display='none'">
+        </div>
+        <h3>3D Graphics Engine</h3>
+        <p>Real-time rendering with OpenGL.</p>
+        <a href="#" class="btn outline small">View Project</a>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="contact" id="contact">
+    <h2 class="heading">Contact Me</h2>
+    <p>Let’s work together! Feel free to reach out.</p>
+
+    <p class="email"><a href="mailto:dongefer.bocboc@edu.ph">dongefer.bocboc@edu.ph</a> &bull; Philippines</p>
+
+    <div class="social">
+      <a href="https://github.com/" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+      <a href="https://youtube.com/" target="_blank">YouTube</a>
+    </div>
+
+    <a href="mailto:lorenzo.cagula@edu.ph" class="btn">Send Message</a>
+  </section>
+
+
+  <footer class="footer">
+    <!-- CHANGE: your name -->
+    <p>© 2026 Bocboc Don Gefer Q. | Computer Scientist Portfolio. All rights reserved.</p>
+    <p class="motto">Code Today. Innovate Tomorrow.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
